@@ -112,8 +112,8 @@ It enables automatic image captioning, showing how visual understanding can be e
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/daniloarruda13/Keras-Deep-Learning.git
+cd Keras-Deep-Learning
 ```
 
 Install dependencies:
@@ -121,6 +121,13 @@ Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
+
+Then, run the notebook:
+
+```bash
+jupyter notebook main_notebook.ipynb
+```
+
 ## Author
 
 This project was created by [Danilo Arruda, PhD](https://github.com/daniloarruda13).
