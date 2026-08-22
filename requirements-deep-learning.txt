@@ -1,0 +1,6 @@
+# TensorFlow currently requires Python 3.10-3.13 for this project.
+-r requirements.txt
+keras>=3
+tensorflow>=2.16
+jupyter>=1
+matplotlib>=3.7

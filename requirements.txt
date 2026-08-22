@@ -1,6 +1,3 @@
-tensorflow
-keras
-numpy
-matplotlib
-pillow
-jupyter
+# Lightweight dataset-audit dependencies
+numpy>=1.24
+pillow>=10
